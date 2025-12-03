@@ -1,0 +1,8 @@
+package kingdee.fm.strategy.demo.stragtegy;
+
+public class ConcreteStrategyB implements Strategy {
+    @Override
+    public void algorithm() {
+        System.out.println("执行策略B算法！");
+    }
+}
